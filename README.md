@@ -8,6 +8,10 @@ We publish explanations of trading costs, exchange conditions, and digital asset
 
 **[Average entry price & break-even calculator](https://github.com/wlwli1/coinpop-average-cost-calculator)** — documentation, formulas, and a worked example for the existing CoinPop browser calculator. Calculate the cost of multiple purchases and the sell price needed to cover the entered fees.
 
+## Public API example
+
+**[Bybit API Market Data Starter](https://github.com/wlwli1/bybit-api-trading-guide)** — a read-only Python ticker example with error handling and local checks. No API key is required.
+
 ## Contact and disclosures
 
 - Support: [support@coinpopbit.com](mailto:support@coinpopbit.com)
